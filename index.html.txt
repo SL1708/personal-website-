@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam Lee | Digital Marketing Management</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Sam Lee</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#interests">Interests</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section id="about" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-image">
+                <img src="images/profile.jpg" alt="Sam Lee Profile Picture" onerror="this.src='https://via.placeholder.com/400x400?text=Sam+Lee'"> 
+            </div>
+            <div class="hero-text">
+                <h1>Digital Marketing Management</h1>
+                <p>
+                    As a postgraduate student in Digital Marketing Management, I bridge the gap between academic theory and practical application. My expertise is anchored in the e-commerce sector, where I am currently conducting research to uncover emerging market trends and optimization strategies. I am passionate about leveraging these insights to build sustainable digital footprints for forward-thinking businesses.
+                </p>
+                <a href="#contact" class="btn">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="interests" class="section-bg">
+        <div class="container">
+            <h2 class="section-title">Research & Working Interests</h2>
+            <div class="interests-grid">
+                <div class="interest-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Digital Marketing</h3>
+                </div>
+                <div class="interest-card">
+                    <i class="fas fa-video"></i>
+                    <h3>Livestreaming Ecommerce</h3>
+                </div>
+                <div class="interest-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Marketing Analytics</h3>
+                </div>
+                <div class="interest-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>Global Marketing Strategy</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Academic Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="card-content">
+                        <h3>Livestreaming Ecommerce</h3>
+                        <p class="subtitle">The motivation behind purchasing</p>
+                        <p>An in-depth analysis of consumer psychology within live commerce environments, focusing on impulse buying triggers and host interactivity.</p>
+                        <a href="#" class="text-link">Read Abstract &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-content">
+                        <h3>Consumer Behaviour</h3>
+                        <p class="subtitle">Ecommerce Dynamics</p>
+                        <p>Research focused on the shifting patterns of online shopping behavior post-pandemic and the role of personalization engines.</p>
+                        <a href="#" class="text-link">Read Abstract &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="footer-section">
+        <div class="container">
+            <h2 class="section-title white-text">Contact Me</h2>
+            <div class="social-links">
+                <a href="mailto:samlee1708@icloud.com" class="social-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>samlee1708@icloud.com</span>
+                </a>
+                <a href="https://www.linkedin.com" target="_blank" class="social-item">
+                    <i class="fab fa-linkedin"></i>
+                    <span>Sam Lee | LinkedIn</span>
+                </a>
+                <a href="https://instagram.com" target="_blank" class="social-item">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Sam Lee. All Rights Reserved.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
